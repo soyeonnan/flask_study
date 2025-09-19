@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  {#이게 주석임 그리고 진자 문법은 {{  }}#}
+  <title>{{title}}</title> 
+</head>
+<body>
+
+  <hr>
+  <h1>매크로</h1>
+
+  {# macro 매크로이름(변수명) #}
+
+  {% macro box(item) %}
+    <h1>인기상품</h1>
+    <h2>{{ item }}</h2>
+  {% endmacro %}
+
+  {% for it in items %}
+    {{ box(it) }}
+  {% endfor %}
+
+  <ul>
+    {% for item in items %}
+    <li>{{ loop.index0 }} : {{ item }} : {{ loop.first }}, {{ loop.last }}</li>
+    {% endfor %}
+  </ul>
+
+  {% if name %}
+  <h1>Hello {{name}}</h1>
+  {% else %}
+  <h1>Hello Guest!</h1>
+  {% endif %}
+
+  <hr>
+  <h1>필터</h1>
+  <p>변수에 출력되는 값을 변환 해주는 거</p>
+
+  {# 값이 없거나 ~할 때 표시해줄 값을 설정 할 수 있음?#}
+  <h2>{{ name | default("ㅋㅋㅋ") }}</h2>
+
+  <p>{{ user.name | default("Guest") | upper }}</p>
+  <p>{{ msg | safe }}</p>
+  <p>{{ items | length }}</p>
+  <p>{{ items | join("-") }}</p>
+
+  <p>{{ 3.141592 | round(2) }}</p>
+
+  <p>{{ today }}</p>
+  {#<p>{{ today | datetime.strftime("%Y-%m-%d") }}</p>#}
+  <p>{{ today.strftime("%Y-%m-%d") }}</p>
+
+
+  <h1>url_for</h1>
+  <a href="{{ url_for('show_user', username='난이') }}">클릭</a>
+</body>
+</html>

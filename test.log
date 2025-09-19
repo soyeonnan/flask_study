@@ -1,0 +1,17 @@
+ERROR:root:error
+CRITICAL:root:critical
+INFO:werkzeug:[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://localhost:8888
+INFO:werkzeug:[33mPress CTRL+C to quit[0m
+INFO:werkzeug: * Restarting with stat
+ERROR:root:error
+CRITICAL:root:critical
+WARNING:werkzeug: * Debugger is active!
+INFO:werkzeug: * Debugger PIN: 874-100-197
+INFO:werkzeug: * Detected change in 'd:\\hsy\\FLASK_STUDY\\app.py', reloading
+INFO:werkzeug: * Restarting with stat
+INFO:werkzeug: * Restarting with stat
+INFO:werkzeug: * Restarting with stat
+INFO:werkzeug: * Restarting with stat
+INFO:werkzeug: * Restarting with stat
+INFO:werkzeug: * Restarting with stat
